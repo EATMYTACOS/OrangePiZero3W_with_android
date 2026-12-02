@@ -1,4 +1,4 @@
-# Android Gaming on Orange Pi Zero 3W
+# Android Gaming on Orange Pi Zero 3W (Using Mac)
 
 A community project documenting Android apps and games tested on the **Orange Pi Zero 3W (Allwinner A733)**. The first focus is Roblox, Minecraft Bedrock, and Bluetooth controller support.
 
